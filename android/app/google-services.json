@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "451552489578",
+    "project_id": "flikclub-16a86",
+    "storage_bucket": "flikclub-16a86.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:451552489578:android:725d2a7a26262e5ab59a13",
+        "android_client_info": {
+          "package_name": "com.example.flickclub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCC8YBMM0OAbFrV4EHz2APufw-4HsP0HTA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
